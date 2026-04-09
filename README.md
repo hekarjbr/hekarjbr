@@ -13,7 +13,6 @@ I'm just getting started, but privately.. it's probably already more projects th
 If you want to connect, [find me on LinkedIn](https://www.linkedin.com/in/hekar-jabbar-562872329/).
 
 **Fun Facts:**
-- 🏋️ Gym is my second home
-- ☕ I run on coffee
-- 🐛 I create bugs faster than I fix them
-- 🎯 Goal: ship my first app to the App Store
+-  I run on coffee
+-  I create bugs faster than I fix them
+-  Hobbies: bake, gym
